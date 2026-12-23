@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tiendas - Finzaly</title>
+    <meta name="description" content="Tiendas y servicios que publican su catálogo con Finzaly.">
+    <link rel="stylesheet" href="tiendas.css">
+    <script type="module" src="tiendas.js"></script>
+</head>
+<body>
+    <header class="navbar">
+        <div class="nav-container">
+            <a class="logo" href="index.html">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" aria-hidden="true">
+                    <rect width="200" height="200" rx="20" fill="#E9B500"/>
+                    <circle cx="100" cy="100" r="65" fill="#0A1E3D"/>
+                    <path d="M 50 70 Q 75 65, 150 70 M 50 95 L 150 95 M 50 120 Q 75 125, 150 120" stroke="#E9B500" stroke-width="12" fill="none" stroke-linecap="round"/>
+                </svg>
+                Finzaly
+            </a>
+            <a class="nav-link" href="index.html">Inicio</a>
+        </div>
+    </header>
+
+    <main>
+        <noscript><p class="status">Activa JavaScript en tu navegador para ver las tiendas.</p></noscript>
+        <h1>Tiendas</h1>
+        <p class="lead">Negocios que publican su catálogo con Finzaly.</p>
+
+        <div class="filters" id="filters">
+            <label>Tipo <select id="type"><option value="">Todos</option></select></label>
+            <label>Estado <select id="state"><option value="">Todos</option></select></label>
+        </div>
+
+        <ul class="grid" id="stores"></ul>
+        <div class="status" id="status" role="status" hidden></div>
+        <button class="button more" id="more" type="button" hidden>Ver más tiendas</button>
+    </main>
+
+    <footer class="footer">
+        <p><a href="mailto:contacto@finzaly.com">contacto@finzaly.com</a> · <a href="privacy.html">Política de privacidad</a></p>
+    </footer>
+</body>
+</html>

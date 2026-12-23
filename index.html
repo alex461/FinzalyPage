@@ -53,7 +53,24 @@
             color: #0A1E3D;
         }
 
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+        }
+
+        .nav-link {
+            color: #0A1E3D;
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        .nav-link:hover {
+            text-decoration: underline;
+        }
+
         .nav-button {
+            text-decoration: none;
             background-color: #E9B500;
             color: #0A1E3D;
             padding: 0.75rem 1.5rem;
@@ -315,7 +332,10 @@
                 </svg>
                 <h1 class="brand-name">Finzaly</h1>
             </div>
-            <button class="nav-button">Contactar</button>
+            <div class="nav-actions">
+                <a class="nav-link" href="tiendas.html">Tiendas</a>
+                <a class="nav-button" href="mailto:contacto@finzaly.com">Contactar</a>
+            </div>
         </div>
     </nav>
 

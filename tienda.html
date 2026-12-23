@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda - Finzaly</title>
+    <meta name="description" content="Catálogo, horario y contacto de la tienda.">
+    <link rel="stylesheet" href="tiendas.css">
+    <script type="module" src="tienda.js"></script>
+</head>
+<body>
+    <header class="navbar">
+        <div class="nav-container">
+            <a class="logo" href="index.html">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" aria-hidden="true">
+                    <rect width="200" height="200" rx="20" fill="#E9B500"/>
+                    <circle cx="100" cy="100" r="65" fill="#0A1E3D"/>
+                    <path d="M 50 70 Q 75 65, 150 70 M 50 95 L 150 95 M 50 120 Q 75 125, 150 120" stroke="#E9B500" stroke-width="12" fill="none" stroke-linecap="round"/>
+                </svg>
+                Finzaly
+            </a>
+            <a class="nav-link" href="tiendas.html">Ver todas las tiendas</a>
+        </div>
+    </header>
+
+    <main>
+        <noscript><p class="status">Activa JavaScript en tu navegador para ver las tiendas.</p></noscript>
+        <div class="status" id="status" role="status" hidden></div>
+
+        <article id="store" hidden>
+            <span id="banner"></span>
+            <h1 id="name"></h1>
+            <div class="store-meta" id="meta"></div>
+            <div class="actions" id="contact"></div>
+
+            <section id="promos-section"><h2>Promociones</h2><div class="promos" id="promos"></div></section>
+
+            <section>
+                <h2>Productos</h2>
+                <ul class="grid products" id="products"></ul>
+                <div class="status" id="product-status" role="status" hidden></div>
+                <button class="button more" id="more" type="button" hidden>Ver más productos</button>
+                <p class="muted small" id="rate" hidden>Los montos aproximados usan la tasa oficial del BCV. Confirma el precio con la tienda.</p>
+            </section>
+
+            <section id="schedule-section"><h2>Horario</h2><div class="info" id="schedule"></div></section>
+            <section id="address-section"><h2>Dirección</h2><p class="text" id="address"></p></section>
+            <section id="about-section"><h2>Acerca de la tienda</h2><p class="text" id="description"></p></section>
+        </article>
+
+        <dialog id="product" aria-labelledby="product-name">
+            <div class="dialog-photos" id="product-photos"></div>
+            <div class="dialog-body">
+                <h2 id="product-name"></h2>
+                <p><strong id="product-price"></strong> <span class="muted small" id="product-other"></span></p>
+                <p class="text" id="product-description"></p>
+                <button class="button" id="close" type="button">Cerrar</button>
+            </div>
+        </dialog>
+    </main>
+
+    <footer class="footer">
+        <p><a href="mailto:contacto@finzaly.com">contacto@finzaly.com</a> · <a href="privacy.html">Política de privacidad</a></p>
+    </footer>
+</body>
+</html>
